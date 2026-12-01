@@ -32,3 +32,5 @@ Untuk **petak A**, warga dapat menyetujui uji kopi terbatas, menunda tanam, memp
 | [Buku LONGANG — Kopi Kapulaga dan Agroforestri Pinus](dokumen/Buku_LONGANG_Kopi_Kapulaga_Agroforestri_2026.pdf) | Naskah proyek, 31 halaman. Rencana 90 hari ada di halaman 24, lembar uji pasar di halaman 29, dan lembar keputusan usaha di halaman 30. |
 | [Surat permohonan agroforestri kopi Padang Longang](dokumen/Surat_Permohonan_Agroforestri_Kopi_Padang_Longang.pdf) | Draf surat kepada Bupati Lima Puluh Kota dengan lampiran usulan kerja 90 hari, 2 halaman. Tanggal dan penandatangan diisi oleh pemohon. |
 | [Buku kerja Padang Longang — 90 hari dan tindak lanjut](dokumen/Buku_Kerja_Padang_Longang_90_Hari_dan_Tindak_Lanjut.pdf) | Formulir lapangan kosong, 15 halaman. Dapat diisi di pembaca PDF atau dicetak untuk musyawarah dan pengamatan. |
+
+[Percakapan Gz dan asisten tentang penyusunan buku kerja dan publikasi proposal, 27 November–1 Desember 2026](percakapan/2026-12-01-padang-longang.md)
