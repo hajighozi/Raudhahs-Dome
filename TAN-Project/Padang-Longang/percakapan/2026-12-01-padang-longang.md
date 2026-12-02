@@ -1,6 +1,6 @@
 # Percakapan Gz dan asisten tentang Padang Longang
 
-27 November–1 Desember 2026 (WIB). Percakapan ini mengikuti penyusunan buku kerja 90 hari sampai permintaan Gz untuk mengarsipkan obrolan di GitHub.
+27 November–2 Desember 2026 (WIB). Percakapan ini mengikuti penyusunan buku kerja 90 hari, penerbitan proposal, dan pengarsipan obrolan beserta formulirnya di GitHub.
 
 Tiga balasan tentang formulir musyawarah dan pengamatan tersedia sebagai petikan. Tanda […] menunjukkan jeda dalam petikan. Ejaan pesan Gz dipertahankan. Tautan berkas diarahkan ke salinan di repositori. [Proposal dan dokumen proyek](../README.md)
 
@@ -22,7 +22,7 @@ Tiga balasan tentang formulir musyawarah dan pengamatan tersedia sebagai petikan
 
 > Lanjutkan obrolan ini
 
-**Asisten · petikan tentang hari 1–30**
+**Asisten · petikan tentang hari 1–30** · [Lembar musyawarah awal (PDF)][musyawarah]
 
 > Gz, ambo siapkan **lembar musyawarah awal Padang Longang** untuk 30 hari pertama kajian kopi di bawah pinus. PDF tiga halaman ini bisa diisi langsung atau dicetak.
 >
@@ -36,7 +36,7 @@ Tiga balasan tentang formulir musyawarah dan pengamatan tersedia sebagai petikan
 
 > Next
 
-**Asisten · petikan tentang hari 31–60**
+**Asisten · petikan tentang hari 31–60** · [Lembar pengamatan petak (PDF)][pengamatan]
 
 > Gz, **lembar pengamatan Padang Longang untuk hari 31–60** sudah bisa diisi atau dicetak. Satu salinan membandingkan calon petak kopi **A** dengan petak pembanding **B**. Kode petak dan status izin diambil dari musyawarah awal.
 >
@@ -52,7 +52,7 @@ Tiga balasan tentang formulir musyawarah dan pengamatan tersedia sebagai petikan
 
 > Nex
 
-**Asisten · petikan tentang hari 61–90**
+**Asisten · petikan tentang hari 61–90** · [Berita acara musyawarah (PDF)][berita-acara]
 
 > Gz, **formulir berita acara musyawarah Padang Longang untuk hari 61–90** sudah siap. PDF empat halaman ini bisa diisi langsung atau dicetak. Gunakan satu salinan untuk setiap pasangan petak.
 >
@@ -160,8 +160,41 @@ Tiga balasan tentang formulir musyawarah dan pengamatan tersedia sebagai petikan
 
 > Percakapan ini juga push
 
-[musyawarah]: ../dokumen/Buku_Kerja_Padang_Longang_90_Hari_dan_Tindak_Lanjut.pdf#page=2
-[pengamatan]: ../dokumen/Buku_Kerja_Padang_Longang_90_Hari_dan_Tindak_Lanjut.pdf#page=5
+**Asisten**
+
+> Gz, ambo tambahkan percakapan ini ke folder `Padang-Longang` di GitHub. Ambo susun pesan sesuai urutannya dan tautkan dokumen yang dibahas ke salinannya di repositori.
+
+**Asisten**
+
+> Ambo menemukan kembali pesan Gz dan petikan dari tiga balasan awal tentang formulir 90 hari. Bagian yang hanya tersedia sebagai petikan ambo tandai di arsip, supaya pembaca tahu persis mana yang bisa dikutip.
+
+**Asisten**
+
+> Alah ambo unggah, Gz. Percakapan Padang Longang tanggal 27 November–1 Desember 2026 kini bisa dibuka dari halaman proposal di cabang `main`. Ejaan pesan Gz dipertahankan. Tiga balasan awal tentang formulir 90 hari ditandai sebagai petikan karena teks lengkapnya belum tersedia.
+>
+> [Baca arsip percakapan][arsip-awal] · [Commit `858280c`][unggahan-arsip]
+
+**Gz**
+
+> N
+
+**Asisten**
+
+> Gz, ambo lanjutkan arsip Padang Longang dengan tiga formulir asli yang dibagikan dalam percakapan. Ambo cocokkan isinya dengan buku kerja 15 halaman, lalu pasang tautan ke masing-masing formulir di bagian obrolan yang membahasnya.
+
+**Asisten**
+
+> Sebelas halaman isi formulir cocok dengan halaman 2–12 buku gabungan. Ambo juga sudah mencoba mengisi kolom dan memilih jawaban pada salinan uji. Berkas yang akan diunggah tetap kosong dan siap dipakai warga.
+
+## 2 Desember · Melanjutkan unggahan formulir
+
+**Gz**
+
+> Continue this chat
+
+[musyawarah]: ../dokumen/formulir/Lembar_Musyawarah_Awal_Padang_Longang.pdf
+[pengamatan]: ../dokumen/formulir/Lembar_Pengamatan_Petak_Padang_Longang_Hari_31-60.pdf
+[berita-acara]: ../dokumen/formulir/Berita_Acara_Padang_Longang_Hari_61-90.pdf
 [buku-kerja]: ../dokumen/Buku_Kerja_Padang_Longang_90_Hari_dan_Tindak_Lanjut.pdf
 [buku-longang]: ../dokumen/Buku_LONGANG_Kopi_Kapulaga_Agroforestri_2026.pdf
 [surat]: ../dokumen/Surat_Permohonan_Agroforestri_Kopi_Padang_Longang.pdf
@@ -169,3 +202,5 @@ Tiga balasan tentang formulir musyawarah dan pengamatan tersedia sebagai petikan
 [tan-saat-ditarik]: https://github.com/hajighozi/Raudhahs-Dome/tree/61791eb30139f3ebfe12121d9d12fdbd0c6f0e7f/TAN-Project
 [mp-012]: https://github.com/hajighozi/Raudhahs-Dome/blob/61791eb30139f3ebfe12121d9d12fdbd0c6f0e7f/TAN-Project/Minangkabau-Propolis/research/MP-012-Methodology.md
 [unggahan-proposal]: https://github.com/hajighozi/Raudhahs-Dome/commit/1108d185c37cca589e9a7702ce3bc3c09e985ebc
+[arsip-awal]: https://github.com/hajighozi/Raudhahs-Dome/blob/858280c03caffde6d64895a7984dad44244b9d2f/TAN-Project/Padang-Longang/percakapan/2026-12-01-padang-longang.md
+[unggahan-arsip]: https://github.com/hajighozi/Raudhahs-Dome/commit/858280c03caffde6d64895a7984dad44244b9d2f

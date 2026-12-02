@@ -33,4 +33,14 @@ Untuk **petak A**, warga dapat menyetujui uji kopi terbatas, menunda tanam, memp
 | [Surat permohonan agroforestri kopi Padang Longang](dokumen/Surat_Permohonan_Agroforestri_Kopi_Padang_Longang.pdf) | Draf surat kepada Bupati Lima Puluh Kota dengan lampiran usulan kerja 90 hari, 2 halaman. Tanggal dan penandatangan diisi oleh pemohon. |
 | [Buku kerja Padang Longang — 90 hari dan tindak lanjut](dokumen/Buku_Kerja_Padang_Longang_90_Hari_dan_Tindak_Lanjut.pdf) | Formulir lapangan kosong, 15 halaman. Dapat diisi di pembaca PDF atau dicetak untuk musyawarah dan pengamatan. |
 
-[Percakapan Gz dan asisten tentang penyusunan buku kerja dan publikasi proposal, 27 November–1 Desember 2026](percakapan/2026-12-01-padang-longang.md)
+### Formulir per tahap
+
+Untuk membawa satu formulir ke rapat atau ke petak, pilih PDF sesuai tahap yang sedang dikerjakan. Kolom terakhir menunjukkan tempat formulir itu dalam buku kerja gabungan.
+
+| Waktu | Formulir asli | Halaman buku kerja |
+| --- | --- | --- |
+| Hari 1–30 | [Musyawarah awal](dokumen/formulir/Lembar_Musyawarah_Awal_Padang_Longang.pdf) | 2–4 |
+| Hari 31–60 | [Pengamatan petak A dan B](dokumen/formulir/Lembar_Pengamatan_Petak_Padang_Longang_Hari_31-60.pdf) | 5–8 |
+| Hari 61–90 | [Berita acara musyawarah](dokumen/formulir/Berita_Acara_Padang_Longang_Hari_61-90.pdf) | 9–12 |
+
+[Percakapan Gz dan asisten tentang penyusunan buku kerja dan publikasi proposal, 27 November–2 Desember 2026](percakapan/2026-12-01-padang-longang.md)
