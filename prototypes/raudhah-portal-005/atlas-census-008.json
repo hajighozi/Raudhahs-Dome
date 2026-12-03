@@ -1,0 +1,231 @@
+{
+  "id": "RAUDHAH-ATLAS-DEEP-CENSUS-008",
+  "status": "PARTIAL_INTERNAL_INDEX",
+  "sources": [
+    {
+      "repo": "Raudhahs-Dome",
+      "ref": "85a69d14cc92806ecc7d70e24c096c778c8132d8",
+      "path": "README.md",
+      "blob": "bdcefe5d37617aad37c0f59e52f2a8c515f923dd",
+      "url": "https://github.com/hajighozi/Raudhahs-Dome/blob/85a69d14cc92806ecc7d70e24c096c778c8132d8/README.md",
+      "status": "READ"
+    },
+    {
+      "repo": "throwbadly",
+      "ref": "0c1db8942c76cf391141e5109f8b1b18a5456ad2",
+      "path": "README.md",
+      "blob": "5a504f6cb1bd6b1d8cfc50d64d7da0716c0c13fd",
+      "url": "https://github.com/hajighozi/throwbadly/blob/0c1db8942c76cf391141e5109f8b1b18a5456ad2/README.md",
+      "status": "READ"
+    },
+    {
+      "repo": "AL-MUDDAKIR-",
+      "ref": "dd077f39f82c63e9dd5439c8c254295e881cb3a7",
+      "path": "README.md",
+      "blob": "3efa32f156e2bfdba18b254bbe99e04824297505",
+      "url": "https://github.com/hajighozi/AL-MUDDAKIR-/blob/dd077f39f82c63e9dd5439c8c254295e881cb3a7/README.md",
+      "status": "READ"
+    },
+    {
+      "repo": "throwbadly",
+      "ref": "0c1db8942c76cf391141e5109f8b1b18a5456ad2",
+      "path": ".agents/skills/raudhah-core/SKILL.md",
+      "blob": "d281807eceb9f86126ded7c22530485e437fc60e",
+      "url": "https://github.com/hajighozi/throwbadly/blob/0c1db8942c76cf391141e5109f8b1b18a5456ad2/.agents/skills/raudhah-core/SKILL.md",
+      "status": "READ"
+    },
+    {
+      "repo": "throwbadly",
+      "ref": "0c1db8942c76cf391141e5109f8b1b18a5456ad2",
+      "path": ".agents/skills/raudhah-ethics/SKILL.md",
+      "blob": "a9f4952b3e2a072d31695bf5f526071a866378f5",
+      "url": "https://github.com/hajighozi/throwbadly/blob/0c1db8942c76cf391141e5109f8b1b18a5456ad2/.agents/skills/raudhah-ethics/SKILL.md",
+      "status": "READ"
+    },
+    {
+      "repo": "throwbadly",
+      "ref": "0c1db8942c76cf391141e5109f8b1b18a5456ad2",
+      "path": ".agents/skills/raudhah-manual-acceleration/SKILL.md",
+      "blob": "cbf01eb690be994f704406746b44be61ec215f7c",
+      "url": "https://github.com/hajighozi/throwbadly/blob/0c1db8942c76cf391141e5109f8b1b18a5456ad2/.agents/skills/raudhah-manual-acceleration/SKILL.md",
+      "status": "READ"
+    },
+    {
+      "repo": "throwbadly",
+      "ref": "0c1db8942c76cf391141e5109f8b1b18a5456ad2",
+      "path": ".agents/skills/raudhah-bug-rejection/SKILL.md",
+      "blob": "406c65094af666c912526cbe505365eceeb9b7f4",
+      "url": "https://github.com/hajighozi/throwbadly/blob/0c1db8942c76cf391141e5109f8b1b18a5456ad2/.agents/skills/raudhah-bug-rejection/SKILL.md",
+      "status": "READ"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "root",
+      "parent": null,
+      "label": "Raudhah",
+      "kind": "root",
+      "source": 0
+    },
+    {
+      "id": "repo0",
+      "parent": "root",
+      "label": "Raudhahs-Dome",
+      "kind": "repository",
+      "source": 0
+    },
+    {
+      "id": "repo1",
+      "parent": "root",
+      "label": "throwbadly",
+      "kind": "repository",
+      "source": 1
+    },
+    {
+      "id": "repo2",
+      "parent": "root",
+      "label": "AL-MUDDAKIR-",
+      "kind": "repository",
+      "source": 2
+    },
+    {
+      "id": "dna0",
+      "parent": "repo1",
+      "label": "IQRA",
+      "kind": "function",
+      "source": 1
+    },
+    {
+      "id": "dna1",
+      "parent": "repo1",
+      "label": "FAHM",
+      "kind": "function",
+      "source": 1
+    },
+    {
+      "id": "dna2",
+      "parent": "repo1",
+      "label": "TAZKIYAH",
+      "kind": "function",
+      "source": 1
+    },
+    {
+      "id": "dna3",
+      "parent": "repo1",
+      "label": "KHIDMAH",
+      "kind": "function",
+      "source": 1
+    },
+    {
+      "id": "track0",
+      "parent": "repo1",
+      "label": "Al Muddakir",
+      "kind": "track",
+      "source": 1
+    },
+    {
+      "id": "track1",
+      "parent": "repo1",
+      "label": "Surau Shift",
+      "kind": "track",
+      "source": 1
+    },
+    {
+      "id": "track2",
+      "parent": "repo1",
+      "label": "Tan Project",
+      "kind": "track",
+      "source": 1
+    },
+    {
+      "id": "skill0",
+      "parent": "repo1",
+      "label": "raudhah-core",
+      "kind": "skill",
+      "source": 3
+    },
+    {
+      "id": "skill1",
+      "parent": "repo1",
+      "label": "raudhah-ethics",
+      "kind": "skill",
+      "source": 4
+    },
+    {
+      "id": "skill2",
+      "parent": "repo1",
+      "label": "raudhah-manual-acceleration",
+      "kind": "skill",
+      "source": 5
+    },
+    {
+      "id": "skill3",
+      "parent": "repo1",
+      "label": "raudhah-bug-rejection",
+      "kind": "skill",
+      "source": 6
+    }
+  ],
+  "relations": [
+    {
+      "from": "track0",
+      "to": "dna0",
+      "type": "documented_pedagogical_role",
+      "source": 1
+    },
+    {
+      "from": "track0",
+      "to": "dna1",
+      "type": "documented_pedagogical_role",
+      "source": 1
+    },
+    {
+      "from": "track1",
+      "to": "dna2",
+      "type": "documented_pedagogical_role",
+      "source": 1
+    },
+    {
+      "from": "track2",
+      "to": "dna3",
+      "type": "documented_pedagogical_role",
+      "source": 1
+    }
+  ],
+  "coverage": {
+    "repository_listing": 3,
+    "full_file_tree": null,
+    "official_conversations": null,
+    "works": null,
+    "decisions": null,
+    "verified_progress": null
+  },
+  "privacy": "Internal metadata only; no raw private content or automation IDs. Not approved for publication.",
+  "tests": [
+    {
+      "id": 1,
+      "pass": true
+    },
+    {
+      "id": 2,
+      "pass": true
+    },
+    {
+      "id": 3,
+      "pass": true
+    },
+    {
+      "id": 4,
+      "pass": true
+    },
+    {
+      "id": 5,
+      "pass": true
+    },
+    {
+      "id": 6,
+      "pass": true
+    }
+  ],
+  "next": "Enumerate complete repository trees via authorized read capability; verify house registers and runtime receipts; integrate graph rendering and browser tests."
+}
